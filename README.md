@@ -1,253 +1,105 @@
-# Recipe Page
+<table>
+  <tr>
+    <td width="38%" align="center">
+      <img src="./images/image-omelette.jpeg" alt="Simple Omelette Recipe" width="100%" style="border-radius: 12px;" />
+    </td>
+    <td width="62%" valign="middle">
+      <h1>🍳 Simple Omelette — Recipe Page</h1>
+      <p>
+        A clean, typography-driven culinary recipe card built as a solution to the
+        <a href="https://www.frontendmentor.io/challenges/recipe-page-KiTsR8QQKm"><strong>Frontend Mentor Recipe Page Challenge</strong></a>,
+        crafted with semantic HTML5 and modern CSS3 custom properties.
+      </p>
+      <p>
+        <a href="https://shariar-ahamed.github.io/Recipe_page/">
+          <img src="https://img.shields.io/badge/Live_Demo-Visit_Site-854632?style=flat&logo=githubpages&logoColor=white" alt="Live Demo" />
+        </a>
+        <img src="https://img.shields.io/badge/HTML5-Semantic-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-Custom_Properties-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/Fonts-Young_Serif_%26_Outfit-7B284F?style=flat&logo=googlefonts&logoColor=white" alt="Typography" />
+      </p>
+    </td>
+  </tr>
+</table>
 
-# Frontend Mentor - Recipe Page
+---
 
-This is a solution to the [Social links profile](https://www.frontendmentor.io/challenges/recipe-page-KiTsR8QQKm). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+## 🖼️ Visual Showcase
 
-## Table of contents
+<table>
+  <thead>
+    <tr>
+      <th width="68%">🖥️ Desktop View</th>
+      <th width="32%">📱 Mobile View</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="top">
+        <img src="./Desktop-view.png" alt="Recipe Page Desktop Preview" width="100%" />
+      </td>
+      <td align="center" valign="top">
+        <img src="./Mobile_Phone_view.png" alt="Recipe Page Mobile Preview" width="100%" />
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-- [Overview](#overview)
-  - [Screenshot](#screenshot)
-  - [Links](#links)
-- [My process](#my-process)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
-  - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
-- [Author](#author)
+---
 
+## 🎨 Design System & Typography
 
-## Overview
+The layout follows a warm editorial cookbook aesthetic built with CSS custom properties (`:root`):
 
-### Screenshot
+| Element | Implementation |
+| :--- | :--- |
+| **Display Headings** | `Young Serif` (serif) — warm, classic editorial hierarchy |
+| **Body & Metadata** | `Outfit` (sans-serif) — crisp readability for ingredients & steps |
+| **Color Palette** | Warm Stone (`hsl(30, 54%, 90%)`), Terracotta Brown (`#854632`), Soft Rose (`hsl(330, 100%, 98%)`), Deep Rose (`hsl(332, 51%, 32%)`) |
+| **Card Layout** | Centered Flexbox container with `30px` rounded corners and structured section dividers |
 
--PC screenshot :
-![](./Desktop-view.png)
+---
 
+## ⚙️ Technical Highlights
 
--Phone screenshot:
+- **CSS Counters (`counter-reset` / `counter-increment`):** Custom terracotta-colored numbered steps in the *Instructions* section via `::before` pseudo-elements.
+- **Custom List Markers:** Styled circular (`•`) and square (`■`) bullet accents matching the recipe color system.
+- **Structured Nutrition Table:** Semantic HTML `<table>` with clean row dividers and right-aligned highlighted macro values (`Calories`, `Carbs`, `Protein`, `Fat`).
+- **Zero-Dependency Build:** Lightweight pure HTML5 & CSS3 with Google Fonts preconnect optimization.
 
-![](./Mobile_Phone_view.png)
+---
 
--Active States:
+## 📁 Project Structure
 
-<img src="https://raw.githubusercontent.com/shariar-ahamed/Recipe_page/main/active-states.jpg" alt="Active States" width="466" height="953">
-
-### Links
-
-- Solution URL: (https://Shariar-Ahamed.github.io/Recipe_page/)
-
-## My process
-
-### Built with
-
-- Semantic HTML5 markup
-- CSS custom properties
-- Use Some Tag
-
-
-### What I learned
-
-For me it was very dificult to choose the right properties in css to get the body and be seen as the style guide declared.
-
-At the end, i believe i did a good job with the things that i used.
-Always open to any comments  
-
-```
-/* Body Styles */
-body {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
-  background-color: var(--Stone1);
-}
-
-/* Main Div */
-.main_div{
-margin: 15% auto;
-height: 90%;
-width: 600px;
-background-color: var(--White);
-border-radius: 30px; 
-padding: 25px;
-}
-
-/* Image */
-img{
-  
-  border-radius: 15px;
-  height: 100%;
-  width: 100%;
-}
-
-
-
-h1{
-  margin-top: 30px ;
-  font-family: "Young Serif", serif;
-  font-weight: 700;
-  font-style: normal;
-}
-
-
-.div_p{
-  margin-top: 10px ;
-  font-family: "Outfit", sans-serif;
-  font-weight:300;
-  font-style: normal;
-}
-
-.preparation_time{
-  margin-top: 30px;
-  background-color: var(--Rose1);
-  padding: 10px;
-  border-radius: 5px; 
-}
-
-.preparation_time h3{
- font-size: 900;
- font-family: "Outfit", sans-serif;
- padding: 20px 0px 10px 10px;
- color: var(--Rose);
-}
-
-.preparation_time ul{
-  line-height: 30px;
-  
-}
-
-.preparation_time ul li{
-  list-style-position: inside;
-  margin-left: 15px;
-  font-family: "Outfit", sans-serif;
-  font-weight:300;
-  font-style: normal;
-}
-
-.preparation_time ul li::before {
-  content: "•";
-  color: #854632; 
-  font-size: 18px;
-  display: inline-block;
-  width: 1em;
-  margin-right: 10px;
-}
-
-.preparation_time ul li span{
-  font-weight:600;
-}
-
-
-/* Ingredients */
-.Ingredients h2{
-  margin-top: 20px;
-  font-family: "Young Serif", serif;
-  font-weight: 600;
-  font-style: normal;
-  color: var(--Brown);
-}
-
-.Ingredients ul{
-  line-height: 30px;
-  
-}
-
-.Ingredients ul li{
-  list-style-position: inside;
-  margin-left: 15px;
-  font-family: "Outfit", sans-serif;
-  font-weight:300;
-  font-style: normal;
-}
-
-.Ingredients ul li::before {
-  content: "■";
-  color: #854632; 
-  font-size: 10px;
-  display: inline-block;
-  width: 1em;
-  margin-right: 15px;
-}
-
-hr{
-  margin: 20px auto;
-  width: 100%;
-  color: rgb(233, 199, 199);
-}
-
-
-/* Instructions  */
-.instructions h2{
-  margin: 20px 0px;
-  font-family: "Young Serif", serif;
-  font-weight: 600;
-  font-style: normal;
-  color: var(--Brown);
-}
-
-
-.instructions {
-  counter-reset: my-counter;
-  list-style: none;
-  padding-left: 20px;
-}
-
-.instructions li {
-  counter-increment: my-counter;
-  position: relative;
-  margin-bottom: 8px;
-  padding-left: 25px;
-  color: black; /* Text color */
-  font-family: "Outfit", sans-serif;
-  font-weight:300;
-  font-style: normal;
-}
-
-.instructions ol li::before {
-  content: counter(my-counter) ".";
-  position: absolute;
-  left: 0;
-  color: #854632; /* Number color */
-  font-weight: bold;
-}
-
-.font_bold{
-  font-weight: 600;
-}
-
-
-/* Nutrition */
-.nutrition-section h2 {
-  margin-top: 10px;
-  font-family: "Young Serif", serif;
-  font-weight: 600;
-  font-style: normal;
-  color: var(--Brown);
-}
-
-.nutrition-section p {
-  padding-top: 10px ;
-  font-family: "Outfit", sans-serif;
-  font-weight:300;
-  font-style: normal;
-}
-
-.nutrition-table {
-  font-family: "Outfit", sans-serif;
-  font-weight:300;
-  font-style: normal;
-  margin-top: 10px;
-  width: 100%;
-  border-collapse: collapse;
-}
-
+```text
+Recipe_page/
+├── images/
+│   ├── favicon-32x32.png       # Browser tab favicon
+│   └── image-omelette.jpeg     # Recipe hero photography
+├── Desktop-view.png            # Desktop preview screenshot
+├── Mobile_Phone_view.png       # Mobile preview screenshot
+├── index.html                  # Semantic recipe card markup
+├── style.css                   # Variables, typography & layout styles
+└── README.md                   # Documentation
 ```
 
-### Continued development
-*****************
+---
 
-## Author
-- Frontend Mentor - [@sharierahmed11](https://www.frontendmentor.io/profile/sharierahmed11)
+## 🚀 Run Locally
 
+```bash
+# Clone the repository
+git clone https://github.com/Shariar-Ahamed/Recipe_page.git
+cd Recipe_page
 
+# Open index.html in your preferred browser
+```
+
+---
+
+## 🔗 Links & Author
+
+- **Live Preview:** [shariar-ahamed.github.io/Recipe_page](https://shariar-ahamed.github.io/Recipe_page/)
+- **Challenge:** [Frontend Mentor — Recipe Page](https://www.frontendmentor.io/challenges/recipe-page-KiTsR8QQKm)
+- **Frontend Mentor:** [@sharierahmed11](https://www.frontendmentor.io/profile/sharierahmed11)
+- **GitHub:** [@Shariar-Ahamed](https://github.com/Shariar-Ahamed)
